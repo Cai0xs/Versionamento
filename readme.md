@@ -1,4 +1,4 @@
-# ***Pesquisa controle de vesrão*** 
+# ***Pesquisa controle de versão*** 
 
 - ***Os sistemas de controle de versões (também chamados de Version Control Systems – VCS) são ferramentas fundamentais no desenvolvimento de software moderno. Eles permitem registrar, rastrear e gerenciar todas as alterações feitas em arquivos ao longo do tempo. Seu uso vai muito além do código-fonte: também são aplicados em documentos, arquivos de configuração e até em projetos de design. A principal função de um sistema de controle de versões é manter um histórico completo de modificações, possibilitando que desenvolvedores revertam mudanças, comparem versões anteriores e colaborem com outros membros da equipe de forma segura e organizada.***
 
